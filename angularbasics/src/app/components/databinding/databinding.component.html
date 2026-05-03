@@ -1,0 +1,31 @@
+<h3>Data binding</h3>
+<ul>
+    <li>One way data binding</li>
+    <ol>
+        <li>Interpolation</li>
+        <p>I am learning {{course}}</p>
+        <li>Event binding</li>
+        <button class="btn btn-primary m-2" (click)="onBtnClick()">
+            Click</button>
+
+        <button class="btn btn-primary m-2" ()="onBtndblClick()">Double click</button>
+
+        <li>property Binding</li>
+
+           <input type="text" [value]="course">
+           <img src="" [alt]="course">
+             
+        <li>Style binding</li>
+        <p [style.color]="fontColor">Lorem ipsum dolor sit.</p>
+
+        <button class="btn btn-primary m-3" (click)="changeFontColor('red')">Red</button>
+        <button class="btn btn-primary m-3" (click)="changeFontColor('blue')">Blue</button>
+        <button class="btn btn-primary m-3" (click)="changeFontColor('green')">green</button>
+
+       
+    </ol>
+    <li>Two way data binding</li>
+    <ol>
+        <li>ngModel</li>
+    </ol>
+</ul>
